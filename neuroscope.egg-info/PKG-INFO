@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: neuroscope
+Version: 1.0.0
+Summary: Stunning neural network visualizer with animated neurons and particles
+Author: Zain
+Requires-Python: >=3.6
+Requires-Dist: pygame>=2.0.0
+Requires-Dist: numpy>=1.20.0
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

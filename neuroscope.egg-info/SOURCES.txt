@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+setup.py
+neuroscope/__init__.py
+neuroscope/connection.py
+neuroscope/core.py
+neuroscope/neuron.py
+neuroscope/pytorch_parser.py
+neuroscope/styles.py
+neuroscope.egg-info/PKG-INFO
+neuroscope.egg-info/SOURCES.txt
+neuroscope.egg-info/dependency_links.txt
+neuroscope.egg-info/requires.txt
+neuroscope.egg-info/top_level.txt
